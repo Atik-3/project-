@@ -1,0 +1,6 @@
+vehicle_id,owner_id,name,category,battery_kwh,efficiency,charger_kw,max_range_km,soc
+V001,C002,Nissan Leaf,Hatchback,40.0,0.17,7.4,235.2941,80.0
+V002,C002,Tesla Model 3,Sedan,60.0,0.15,11.0,400.0,80.0
+V003,C003,Hyundai Kona,SUV,64.0,0.16,11.0,400.0,90.0
+V004,C004,Ather Scooter,Scooter,3.7,0.035,0.7,105.7143,45.0
+V005,C004,MG ZS EV,SUV,51.0,0.21,7.0,242.8571,45.0

@@ -1,0 +1,18 @@
+key,value,description
+peak_rate,48.0,Peak rate (Rs per kWh)
+offpeak_rate,36.0,Off-peak rate (Rs per kWh)
+peak_start,18.0,Peak window start hour (0-24)
+peak_end,22.0,Peak window end hour (0-24)
+slab1_limit,200.0,Slab 1 upper limit (units per month)
+slab2_limit,500.0,Slab 2 upper limit (units per month)
+slab1_adder,0.0,Slab 1 surcharge (Rs per unit)
+slab2_adder,3.0,Slab 2 surcharge (Rs per unit)
+slab3_adder,6.0,Slab 3 surcharge (Rs per unit)
+fixed_charge,500.0,Fixed monthly charge (Rs)
+tax_pct,17.0,Tax (%)
+charging_eff,0.9,Charging efficiency (0-1)
+low_soc_alert,20.0,Low battery alert below (%)
+daily_charge_limit_kwh,60.0,Daily charging limit per customer (kWh)
+peak_share_limit_pct,50.0,Alert if peak share exceeds (%)
+default_budget,20000.0,Default monthly budget (Rs)
+bill_due_days,15.0,Bill due days after month end

@@ -1,0 +1,5 @@
+user_id,username,password_hash,role,name,email,budget,target_soc
+A001,admin,3a90616955da1699$3510841e77c9abfeb08e968636c260d3cbc93f53cce1cdba6c7195c619d83eb9,admin,Administrator,,0.0,0.0
+C002,ali,7f815f01b0326ad1$37b453881c333acbcf80af145004b3a110b426d5743deae891b654f5783a4cd9,customer,Ali Khan,ali@example.com,40000.0,80.0
+C003,sara,506420b07441aa0f$4ecd56b4401741356e43533585965d72c1e00c213ed19492b6f156d2efb72f95,customer,Sara Ahmed,sara@example.com,15000.0,90.0
+C004,usman,9b7f9c01d75cba16$9e863a1c3fc423c26dc4c2612c3ad1216e34553051ac47b0e75b519cc446a57d,customer,Usman Raza,usman@example.com,20000.0,45.0
